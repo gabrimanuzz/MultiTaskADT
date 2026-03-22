@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="myDoubleLinkList">
+      <HintPath>..\..\..\..\repo\myDoubleLinkList\myDoubleLinkList\bin\Debug\net7.0\myDoubleLinkList.dll</HintPath>
+    </Reference>
+    <Reference Include="myList">
+      <HintPath>..\..\..\..\repo\myLinkedList\myList\bin\Debug\net7.0\myList.dll</HintPath>
+    </Reference>
+    <Reference Include="myQueue">
+      <HintPath>..\..\..\..\repo\myQueue\myQueue\bin\Debug\net7.0\myQueue.dll</HintPath>
+    </Reference>
+    <Reference Include="myStack">
+      <HintPath>..\..\..\..\repo\myStack\myStack\bin\Debug\net7.0\myStack.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
